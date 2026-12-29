@@ -1,0 +1,13 @@
+{
+    "period_start": "2026-10-11T09:24:32.311955+00:00",
+    "period_end": "2026-10-12T09:24:32.311955+00:00",
+    "window_events_fetched": 199,
+    "afk_events_fetched": 37,
+    "developer_events_found": 14,
+    "afk_intervals_found": 14,
+    "focused_minutes_by_application": {
+        "Code.exe": 10.17
+    },
+    "total_unique_focused_minutes": 10.17,
+    "calculation_note": "Per-app minutes can overlap across different apps. total_unique_focused_minutes merges developer intervals across all apps before excluding AFK time."
+}

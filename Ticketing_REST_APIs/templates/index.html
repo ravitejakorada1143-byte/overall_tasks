@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HelpDesk | Support Portal</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="brand-icon">H</div>
+        <div>
+            <h2>HelpDesk</h2>
+            <span>Support Portal</span>
+        </div>
+    </div>
+
+    <div class="header-right">
+        <span class="online-dot"></span>
+        Support Center
+    </div>
+</header>
+
+<main class="main-container">
+
+    <section class="welcome-section">
+        <div>
+            <p class="eyebrow">CUSTOMER SUPPORT</p>
+            <h1>How can we help you?</h1>
+            <p class="welcome-text">
+                Submit a support request and track its progress here.
+            </p>
+        </div>
+    </section>
+
+    <section class="stats-grid">
+        <div class="stat-card">
+            <span>Total Tickets</span>
+            <h2 id="totalTickets">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Open Tickets</span>
+            <h2 id="openTickets">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>In Progress</span>
+            <h2 id="progressTickets">0</h2>
+        </div>
+
+        <div class="stat-card">
+            <span>Resolved</span>
+            <h2 id="resolvedTickets">0</h2>
+        </div>
+    </section>
+
+    <section class="content-grid">
+
+        <div class="panel form-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>Submit a Ticket</h2>
+                    <p>Tell us about the issue you are facing.</p>
+                </div>
+                <span class="heading-icon">+</span>
+            </div>
+
+            <form id="ticketForm">
+
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject"
+                           placeholder="Enter ticket subject" required>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="category">Category</label>
+                        <select id="category" required>
+                            <option value="">Select category</option>
+                            <option value="Technical Support">Technical Support</option>
+                            <option value="Account Issue">Account Issue</option>
+                            <option value="Hardware Issue">Hardware Issue</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="priority">Priority</label>
+                        <select id="priority" required>
+                            <option value="">Select priority</option>
+                            <option value="Low">Low</option>
+                            <option value="Medium">Medium</option>
+                            <option value="High">High</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="description">Description</label>
+                    <textarea id="description" rows="5"
+                              placeholder="Describe your issue in detail..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" id="submitButton">
+                    Submit Ticket
+                    <span>→</span>
+                </button>
+
+                <p id="message" role="status" aria-live="polite"></p>
+
+            </form>
+        </div>
+
+        <div class="panel tracking-panel">
+            <div class="panel-heading">
+                <div>
+                    <h2>My Tickets</h2>
+                    <p>View and track submitted tickets.</p>
+                </div>
+                <button type="button" id="refreshButton"
+                        class="refresh-button">↻</button>
+            </div>
+
+            <div class="search-box">
+                <input type="search" id="searchTicket"
+                       placeholder="Search by ticket ID or subject...">
+            </div>
+
+            <div id="ticketList" class="ticket-list">
+                <div class="empty-state">
+                    <div class="empty-icon">▤</div>
+                    <h3>No tickets yet</h3>
+                    <p>Your submitted tickets will appear here.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer>
+        <p>HelpDesk Support Portal · Day 38 Project</p>
+    </footer>
+
+</main>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

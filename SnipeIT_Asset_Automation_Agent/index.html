@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reftab Asset Automation</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h2>AssetFlow</h2>
+        <span>Reftab Asset Automation Agent</span>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h1>Asset Management Dashboard</h1>
+            <p>Manage and monitor your IT assets efficiently.</p>
+        </section>
+
+        <section class="stats">
+            <div class="card">
+                <h3>Total Assets</h3>
+                <p id="totalAssets">120</p>
+            </div>
+            <div class="card">
+                <h3>Available</h3>
+                <p id="availableAssets">85</p>
+            </div>
+            <div class="card">
+                <h3>Assigned</h3>
+                <p id="assignedAssets">30</p>
+            </div>
+            <div class="card">
+                <h3>Maintenance</h3>
+                <p id="maintenanceAssets">5</p>
+            </div>
+        </section>
+
+        <section class="asset-section">
+            <h2>Asset Management</h2>
+
+            <div class="controls">
+                <input type="text" id="searchInput"
+                    placeholder="Search assets...">
+
+                <button onclick="searchAssets()">Search</button>
+                <button onclick="addAsset()">+ Add Asset</button>
+            </div>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Asset ID</th>
+                        <th>Asset Name</th>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Assigned To</th>
+                    </tr>
+                </thead>
+                <tbody id="assetTable"></tbody>
+            </table>
+        </section>
+
+        <section class="chat-section">
+            <h2>AI Asset Assistant</h2>
+            <p>Enter a request to manage your assets.</p>
+
+            <div class="chat-box" id="chatBox">
+                <p class="bot-message">
+                    Hello! How can I help you manage your assets?
+                </p>
+            </div>
+
+            <div class="chat-input">
+                <input type="text" id="chatInput"
+                    placeholder="Example: Show all available laptops">
+
+                <button onclick="sendMessage()">Send</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Day 33 - Reftab Asset Automation Agent</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 33 - Asset Automation Agent</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>IT Asset Automation Agent</h1>
+        <p>Manage IT assets using simple conversational requests</p>
+    </header>
+
+    <main>
+        <section class="chat-section">
+            <h2>Asset Assistant</h2>
+
+            <div id="chatBox">
+                <div class="bot-message">
+                    Hello! I can help you search, assign, and update IT assets.
+                </div>
+            </div>
+
+            <div class="input-area">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Example: Search LAP001"
+                >
+                <button onclick="sendMessage()">Send</button>
+            </div>
+
+            <div class="examples">
+                <p>Try these requests:</p>
+                <button onclick="useExample('Search LAP001')">Search asset</button>
+                <button onclick="useExample('Assign LAP001 to Ravi')">Assign asset</button>
+                <button onclick="useExample('Update LAP001 status to Under Repair')">Update asset</button>
+            </div>
+        </section>
+
+        <section class="assets-section">
+            <h2>Asset Inventory</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Asset Tag</th>
+                        <th>Name</th>
+                        <th>Status</th>
+                        <th>Assigned To</th>
+                        <th>Location</th>
+                    </tr>
+                </thead>
+                <tbody id="assetTable">
+                    <tr>
+                        <td colspan="5">Loading assets...</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context.dev Web Scraper</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo">Context<span>.dev</span></div>
+        <div class="status">
+            <span class="status-dot"></span>
+            API Integration
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="tag">DAY 34 PROJECT</p>
+            <h1>Web Scraping Dashboard</h1>
+            <p class="subtitle">
+                Extract website content using the Context.dev API.
+                Enter a URL and start scraping.
+            </p>
+        </section>
+
+        <section class="scraper-card">
+            <h2>Website Scraper</h2>
+            <p class="description">
+                Enter the website URL you want to scrape.
+            </p>
+
+            <form id="scrapeForm">
+                <label for="websiteUrl">Website URL</label>
+
+                <div class="input-group">
+                    <input
+                        type="url"
+                        id="websiteUrl"
+                        placeholder="https://www.python.org"
+                        required
+                    >
+                    <button type="submit" id="scrapeBtn">
+                        Scrape Website
+                    </button>
+                </div>
+            </form>
+
+            <div id="message" class="message"></div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="successCount">0</h3>
+                <p>Successful</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="failedCount">0</h3>
+                <p>Failed</p>
+            </div>
+
+            <div class="stat-card">
+                <h3 id="totalCount">0</h3>
+                <p>Total URLs</p>
+            </div>
+        </section>
+
+        <section class="results-card">
+            <div class="results-header">
+                <div>
+                    <h2>Scraping Results</h2>
+                    <p class="description">
+                        Extracted website information appears here.
+                    </p>
+                </div>
+
+                <button id="downloadBtn" class="download-btn" disabled>
+                    Download JSON
+                </button>
+            </div>
+
+            <div id="results">
+                <div class="empty-state">
+                    <h3>No scraping results yet</h3>
+                    <p>Enter a website URL above to get started.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Day 34 | Context.dev Web Scraping Project</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

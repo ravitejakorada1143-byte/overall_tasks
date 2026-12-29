@@ -1,0 +1,20 @@
+DAY 21 - UNSCRIPTED SPEAKING EVALUATION
+=============================================
+
+Topic: Describe your favorite place.
+Provider: Groq
+Model: whisper-large-v3-turbo
+Audio file: day21_speaking.wav
+Word count: 113
+Transcription status: Successful
+Timestamp: 2026-10-27T17:21:05.599045
+
+TRANSCRIPT
+---------------------------------------------
+My favorite place is Maredmulli, a beautiful forest area in Andhra Pradesh. It is famous for its green forest, waterfalls, fresh air and natural beauty. I love visiting this place because it makes me feel peaceful and relaxed. The sounds of birds, the cool braza and the beauty scenario help me forget my stress and enjoy nature. I also love the local food especially bamboo chicken. I usually prefer visiting this place with my friends or family. for me marian milly is not just like a tourist place it is a place where i can refresh my mind and feel happy this is why marian mill is my favorite place Thank you. .
+
+FLUENCY EVALUATION
+---------------------------------------------
+Native Azure fluency scores: Not available.
+This implementation provides speech transcription and word count only.
+Prosody, rhythm, and pronunciation are not directly scored by this implementation.

@@ -1,0 +1,4 @@
+.env
+__pycache__/
+.venv/
+day20_recording.wav

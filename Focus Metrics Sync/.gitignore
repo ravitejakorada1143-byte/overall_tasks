@@ -1,0 +1,6 @@
+.env
+*.json
+__pycache__/
+*.pyc
+focus_fallback.jsonl
+focus_sync.log
