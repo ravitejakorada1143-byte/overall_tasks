@@ -1,9 +1,9 @@
 
-# GenAI Engineering – 39 Technical Tasks
+# GenAI  – 39 Technical Tasks
 
 ## About This Repository
 
-Welcome to my GenAI Engineering task repository.
+Welcome to my GenAI task repository.
 
 This repository contains my learning, development, and practical implementation work completed through 39 technical tasks.
 
@@ -59,26 +59,7 @@ Each task focuses on understanding a technical concept and implementing it throu
 - PowerShell
 - Python Virtual Environment
 
-## Repository Structure
 
-```text
-recruitr-day1-engineering/
-│
-├── .gitignore
-├── README.md
-│
-├── Day 1/
-├── Day 2/
-├── Day 3/
-├── Day 4/
-├── Day 5/
-│
-├── ...
-│
-└── Day 39/
-```
-
-Each task folder contains the relevant implementation files, configuration files, and documentation where applicable.
 
 ## Task Categories
 
