@@ -4,7 +4,7 @@ This repository contains 39 hands-on technical tasks completed as part of my Gen
 
 ### Task Areas Covered
 
-**1. Python & API Integration (Days 1–10)**
+**1. Python & API Integration**
 - Python API interfacing and HTTP status handling.
 - LLM prompt templates and dynamic prompt compilation.
 - XML-based prompt structuring and data extraction.
@@ -13,13 +13,13 @@ This repository contains 39 hands-on technical tasks completed as part of my Gen
 - SheetDB API integration and data persistence.
 - Batch data processing, validation and audit logging.
 
-**2. Monitoring, Telemetry & Security (Days 11–14)**
+**2. Monitoring, Telemetry & Security**
 - ActivityWatch deployment and API exploration.
 - Developer activity and focus-time tracking.
 - Firebase telemetry synchronization.
 - Security auditing and credential protection.
 
-**3. Audio & Speech Processing (Days 15–20)**
+**3. Audio & Speech Processing**
 - Audio preprocessing and format validation.
 - Speech-to-text transcription using Whisper.
 - Acoustic anomaly detection.
@@ -27,7 +27,7 @@ This repository contains 39 hands-on technical tasks completed as part of my Gen
 - Pronunciation assessment API integration.
 - AI-based speaking evaluation.
 
-**4. Computer Vision & Proctoring (Days 21–28)**
+**4. Computer Vision & Proctoring**
 - Real-time video processing using OpenCV.
 - Facial landmark and iris tracking.
 - Gaze direction calculations.
@@ -36,19 +36,19 @@ This repository contains 39 hands-on technical tasks completed as part of my Gen
 - Firebase telemetry integration.
 - Frontend telemetry display and system optimization.
 
-**5. LLM Tool Calling & Automation (Days 29–33)**
+**5. LLM Tool Calling & Automation**
 - LLM tool-calling concepts.
 - Tool execution and function routing.
 - AI-based IT asset management.
 - REST API integration with asset management platforms.
 - Conversational asset search and automation.
 
-**6. Web Scraping & Recruitment Automation (Days 34–36)**
+**6. Web Scraping & Recruitment Automation**
 - Context.dev web scraping integration.
 - Autonomous talent scraping and job data extraction.
 - AI candidate evaluation and resume-based job matching.
 
-**7. AI Safety & HelpDesk Automation (Days 37–39)**
+**7. AI Safety & HelpDesk Automation**
 - Fail-safe safeguards to prevent uncontrolled agent execution.
 - Ticketing REST API development using Flask.
 - AI Help Desk Agent using OpenRouter to generate and manage support responses.
